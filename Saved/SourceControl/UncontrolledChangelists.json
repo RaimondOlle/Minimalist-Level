@@ -1,0 +1,43 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/20/CS2HU5QLUPTG04KDHVCZE6.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/MF/8JRWNQVX6YQ078SA3H8CLM.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/MT/9UMWSZTEHSCOUZ3ZJR1RLZ.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/JC/4W2WFJELZUZV47M513SMRA.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/C9/GHS0SY78ZI36JL6WF5223O.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/W6/SGMVPARRM6IC9557YOH1FQ.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/TP/XK3PPH0WNLAOQNQWTEAM62.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/QI/F782XSMOOILN3DWMNA800X.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/OM/JLKOQZ1345A9H2D100MFAE.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/60/7X276RQC1WNM3VMN5UQM5F.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/1V/Y6LHJOMITE9WB5J6XWFQHN.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/2T/N2EIXF15TXCWDP9VQIXHAQ.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/RU/BHZK208EXCN68NGTEI07Z4.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/YN/YJ3YIX4KUL7OKQ6NY80UL9.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/ZD/BNEX3OJV9F2QHIRAV4029Q.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/YI/SZQVQUO5DNKCJKO26DOKXC.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/Y4/14GJXP4WWVUHA4BHCL2QZ1.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/8Q/VVPRJX9MEJJJ648E5NXKWJ.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/ThirdPerson/_GENERATED/raimondo/CubeGridToolOutput_7E136515.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/XZ/VXVXF269PMD3HIRHILH455.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/1K/SZWHCQ5HHRDKJ4AS9UVXBP.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/V0/75E4GEIZXA2H60X8BYHTST.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/VS/XX060WNO6GEZU5BZQCLZPP.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/EE/HZ5WNBFZRJYQPUA6X8TVVT.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/HY/Q7CPP7VHOXBAMAJI90W626.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/AY/KLCRMXKI9WR2P0GDY96C36.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/0N/NTRPN55OWWUSD03K29ZOSH.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/9Y/0ZYR3EYGJ58Y5UOHX47BDJ.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/I7/P89D6B61Y5YIOJ2TV1LKI1.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/9H/C8CFE6A6JXSZPRDGP2RPIV.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/RB/GVH2XZDY5BD7C3J4MLJCJ7.uasset",
+				"C:/Users/raimondo/Downloads/MyProject/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/G4/TMUNTQNUWTETC5J15ZOZU1.uasset"
+			]
+		}
+	]
+}
